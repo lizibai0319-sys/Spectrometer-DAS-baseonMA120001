@@ -1,4 +1,4 @@
-# TCD1304DG Linear CCD Spectrometer
+# TCD1304DG + STM32F407 Linear CCD Spectrometer
 
 This project pairs a four-layer TCD1304DG sensor interface board with an STM32F407 development board. The PCB handles CCD timing, power filtering, and analog signal conditioning. The Python desktop application provides a live spectrum viewer with a built-in simulator.
 
