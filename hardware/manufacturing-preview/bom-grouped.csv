@@ -1,0 +1,34 @@
+﻿Assembly,References,Qty,Value,Footprint,LCSC,SMT_Factory_Excluded,DFM_Notes
+JLCPCB_Basic,"C_3V3A3, C_4V2A3, C_4V2C2, C_5V2, C_5VF2, C_AFE1_2, C_AFE2_2, C_BIAS2, C_CLK2, C_REF_IN1, C_VAD2, C_VDD2",12,100nF_50V_X7R,Capacitor_SMD:C_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,"C_3V3A2, C_4V2A2, C_AFE1_1, C_AFE2_1, C_CLK1, C_LDO33_IN1, C_LDO42_IN1, C_VDD1",8,1uF_25V_X7R,Capacitor_SMD:C_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,"C_3V3A1, C_4V2A1, C_4V2C_A1, C_4V2C_B1, C_5V1, C_5VF_A1, C_5VF_B1, C_BIAS1, C_VAD1",9,10uF_25V_X5R,Capacitor_SMD:C_0805_2012Metric,TBD,NO,
+JLCPCB_Basic,J_USBC1,1,USB-C_6P_PWR,Connector_USB:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal,TBD,NO,
+JLCPCB_Basic,D_TVS1,1,SMAJ5.0A,Diode_SMD:D_SMA,TBD,NO,
+JLCPCB_Basic,"D_5V1, D_EXT1",2,SS34,Diode_SMD:D_SMA,TBD,NO,
+JLCPCB_Basic,F_5V1,1,500mA_PPTC,Fuse:Fuse_1206_3216Metric,TBD,NO,
+JLCPCB_Basic,"FB_4V2_CLK1, FB_5V_ANA1",2,BLM18PG601SN1,Inductor_SMD:L_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,"R_D1, R_D2",2,1,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,Rs_ICG1,1,10,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,R_ISO1,1,100_1%,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,"R_PD_ICG1, R_PD_PHIM1, R_PD_SH1",3,100k,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,R_OS1,1,100k_1%,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,"Rs_SH1, Rs_SH2",2,10_1%,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,"R1, R_BOT1",2,10k_1%,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,R_BIAS_FLT1,1,1k,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,R_IN_PHIM1,1,22,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,Rf1,1,22k_1%,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,R_PROT1,1,2k_1%,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,Rs_PhiM1,1,33,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_Basic,"R_CC1, R_CC2",2,5.1k,Resistor_SMD:R_0603_1608Metric,TBD,NO,
+JLCPCB_SMT_C0G_Verify,Cf1,1,2.0pF_50V_C0G,Capacitor_SMD:C_0603_1608Metric,TBD,NO,0603 C0G/NP0 mandatory (DO NOT substitute X7R); verify Basic/Extended LCSC before PCBA
+JLCPCB_SMT_C0G_Verify,C_BUCKET1,1,470pF_50V_C0G,Capacitor_SMD:C_0603_1608Metric,TBD,NO,0603 C0G/NP0 mandatory (DO NOT substitute X7R); verify Basic/Extended LCSC before PCBA
+Hand,J_MCU1,1,IDC_2x05_M144Z,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical,TBD,YES,Hand-solder THT; Exclude from SMT BOM/POS in Phase 3 PCB while keeping pads
+Hand,J_PWR_EXT1,1,JST_XH_2P_5V,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,JP_5V_MCU1,1,OPEN=DUAL_USB,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,U_CCD1,1,TCD1304DG_DIP22,Package_DIP:DIP-22_W10.16mm,TBD,YES,Hand-solder THT; Exclude from SMT BOM/POS in Phase 3 PCB while keeping pads
+Hand,"U_AFE1, U_AFE2",2,OPA350UA,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,U_CLK1,1,SN74LV4T125PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,TBD,YES,Half-SMT: TSSOP-14 0.65mm hand-solder with flux/drag-solder OR assign to JLCPCB SMT Extended during PCBA
+Hand,U_REF1,1,REF3025,Package_TO_SOT_SMD:SOT-23-3,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,U_LDO33,1,TPS7A2033PDBVR,Package_TO_SOT_SMD:SOT-23-5,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,U_LDO42,1,TPS7A2042PDBVR,Package_TO_SOT_SMD:SOT-23-5,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,RV_BIAS1,1,10k_3296W,Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical,TBD,YES,Half-SMT hand-solder IC/THT part

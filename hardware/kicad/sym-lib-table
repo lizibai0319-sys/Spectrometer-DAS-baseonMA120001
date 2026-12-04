@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TCD1304_Local")(type "KiCad")(uri "${KIPRJMOD}/TCD1304_Local.kicad_sym")(options "")(descr "Local datasheet-verified symbols"))
+)

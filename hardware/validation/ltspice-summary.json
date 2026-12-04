@@ -1,0 +1,245 @@
+{
+  "version": "v0.4",
+  "sim01": {
+    "vref_2v08_dark": 0.5570008926330932,
+    "vref_2v08_bright": 2.738375991276395,
+    "locked_vref": 2.07,
+    "locked_cf_pf": 2.0,
+    "v_dark": 0.5250009001055277,
+    "v_bright": 2.7032072115905716,
+    "ts_rise_ns": 247.00000000000463,
+    "ts_fall_ns": 248.00000000001694,
+    "overshoot_pct": 0.6878927750474492,
+    "cf_10pf_ts_rise_ns": 979.000000000007,
+    "ext_vout_max": 3.286510659376629,
+    "ext_inm_min": 1.366113920979465,
+    "ext_inm_max": 2.932515351895927,
+    "dark42_vout_min": 0.01565326272197468,
+    "dark42_inm_max": 2.864547923999294,
+    "assumptions_and_limits": {
+      "macro_model_scope": "opa350_macro.lib is a 5-pin behavioral macro-model (Offline Fallback); SOIC-8 physical pinout (7=V+, 8=NC) is verified at schematic/netlist/footprint level.",
+      "load_scope": "sim01 applies an isolated R_LOAD=100k bench load; full R_ISO+C_BUCKET+R_PROT+15cm cable+ADC S/H load is verified in sim02."
+    },
+    "pass": true
+  },
+  "sim02": {
+    "locked_riso": 100,
+    "locked_rprot": 2000,
+    "sweep": {
+      "1000": {
+        "overshoot_pct": 1.1110627358508143,
+        "sample_err_mv": 0.010244338685794219,
+        "kick_mv": 444.566574514313,
+        "i_inj_esd_ma": 2.316265918465489,
+        "i_dead_short_ma": 2.8697031663738892,
+        "v_pc0_esd": 0.6087809726992494,
+        "ok": false
+      },
+      "1500": {
+        "overshoot_pct": 0.7136377143227216,
+        "sample_err_mv": 0.008159626679216103,
+        "kick_mv": 489.6176526395073,
+        "i_inj_esd_ma": 1.6264823502114492,
+        "i_dead_short_ma": 1.9966584220259256,
+        "v_pc0_esd": 0.5922817149031785,
+        "ok": true
+      },
+      "2000": {
+        "overshoot_pct": 0.21306132008659284,
+        "sample_err_mv": 0.04088863166673562,
+        "kick_mv": 518.2522416390882,
+        "i_inj_esd_ma": 1.254122002096701,
+        "i_dead_short_ma": 1.5310255339349017,
+        "v_pc0_esd": 0.5814974168602405,
+        "ok": true
+      }
+    },
+    "poweroff_float_cases": {
+      "1000ohm": {
+        "v_mcu_float_v": 0.8611074355416044,
+        "v_pc0_v": 1.428463991085838,
+        "i_inj_ma": 0.8611074355416044
+      },
+      "10000ohm": {
+        "v_mcu_float_v": 2.270154675538607,
+        "v_pc0_v": 2.794962967972334,
+        "i_inj_ma": 0.2270154675538607
+      }
+    },
+    "assumptions_and_limits": {
+      "poweroff_model": "02b uses ideal D_ESD_MCU(Is=1e-12,Rs=10) to VDD_MCU=0V and 02c adds 1k/10k floating rail bleed; actual ST PC0 analog-mode unpowered behavior and M144Z-M4 board rail impedance must be bench-verified."
+    },
+    "pass": true
+  },
+  "sim03": {
+    "locked_rs_phim": 33,
+    "locked_rs_icg": 10,
+    "locked_rs_sh": 10,
+    "phim": {
+      "0": {
+        "tr_ns": 3.1277035023005646,
+        "pk_v": 0.08983876581516843,
+        "ok": true
+      },
+      "22": {
+        "tr_ns": 3.2824720031581367,
+        "pk_v": 0.005421327444052437,
+        "ok": true
+      },
+      "33": {
+        "tr_ns": 3.379164709924974,
+        "pk_v": 0.0,
+        "ok": true
+      },
+      "47": {
+        "tr_ns": 3.5396368397020956,
+        "pk_v": 0.0,
+        "ok": true
+      }
+    },
+    "icg": {
+      "0": {
+        "tr_ns": 24.10397163599653,
+        "pk_v": 0.0,
+        "ok": true
+      },
+      "10": {
+        "tr_ns": 29.66140581144418,
+        "pk_v": 0.0,
+        "ok": true
+      },
+      "22": {
+        "tr_ns": 36.31835692303328,
+        "pk_v": 0.0,
+        "ok": true
+      },
+      "33": {
+        "tr_ns": 42.411129272605784,
+        "pk_v": 0.0,
+        "ok": true
+      }
+    },
+    "sh": {
+      "10": {
+        "tr_ns": 35.07492852302751,
+        "tf_ns": 35.01492774667196,
+        "tr_1x_ns": 71.85110615206095,
+        "pk_v": 0.0,
+        "ok": true
+      },
+      "15": {
+        "tr_ns": 38.45709748700251,
+        "tf_ns": 38.41971624700844,
+        "tr_1x_ns": 78.42653688051966,
+        "pk_v": 0.0,
+        "ok": true
+      },
+      "22": {
+        "tr_ns": 43.1752864205475,
+        "tf_ns": 43.15576242676326,
+        "tr_1x_ns": 87.52443636487408,
+        "pk_v": 0.0,
+        "ok": true
+      }
+    },
+    "sh_skew_stress": {
+      "skew_ns": 2.0,
+      "per_ch_ilim_ma": 35.0,
+      "l_vcc_nh": 3.0,
+      "l_gnd_nh": 3.0,
+      "tr_ns": 40.12513615857768,
+      "tf_ns": 39.127035288978206,
+      "pk_ring_v": 0.0005042390452212331,
+      "i_ch3_peak_ma": 35.000364246078675,
+      "i_ch4_peak_ma": 35.000364246078675,
+      "i_contention_peak_ma": 5.850026916285739,
+      "vcc_droop_mv": 34.74508904718743,
+      "gnd_bounce_mv": 34.81913831502537,
+      "ok": true
+    },
+    "assumptions_and_limits": {
+      "driver_model": "03 uses fixed Ro=45ohm linear sources; 03b adds behavioral +/-35mA current limits, 2ns channel skew, 0.7uF derated C_CLK1, and 3nH VCC/GND parasitics (not transistor-level TI IBIS/SPICE; verify edge/ringing/bounce on bench at TP_SH1 & TP_4V2C1)."
+    },
+    "pass": true
+  },
+  "sim04": {
+    "locked_rd": 1.0,
+    "load_100ohm_nom_peak_db": 1.0445805106440766,
+    "load_10kohm_light_sweep": {
+      "0.0": {
+        "peak_db": 9.607475578629957,
+        "f_peak_khz": 24.547089156850202,
+        "worst_10_50_db": -81.48548326841217,
+        "atten_10m_db": -84.10256192697285,
+        "atten_50m_db": -83.37149880338433,
+        "ok": false
+      },
+      "0.5": {
+        "peak_db": 0.7335559501287567,
+        "f_peak_khz": 18.6208713666286,
+        "worst_10_50_db": -75.94894965675358,
+        "atten_10m_db": -79.76791877609975,
+        "atten_50m_db": -79.48447523027869,
+        "ok": true
+      },
+      "0.68": {
+        "peak_db": 0.40320193379594704,
+        "f_peak_khz": 21.37962089502223,
+        "worst_10_50_db": -75.83658501062709,
+        "atten_10m_db": -79.72608672564598,
+        "atten_50m_db": -79.38988416099362,
+        "ok": true
+      },
+      "1.0": {
+        "peak_db": 1.0993974459048386,
+        "f_peak_khz": 56.2341325190346,
+        "worst_10_50_db": -75.7371189394526,
+        "atten_10m_db": -79.68901931385396,
+        "atten_50m_db": -79.32048763000988,
+        "ok": true
+      },
+      "1.5": {
+        "peak_db": 3.324144858087573,
+        "f_peak_khz": 70.79457843841338,
+        "worst_10_50_db": -75.66702990946587,
+        "atten_10m_db": -79.66284401646516,
+        "atten_50m_db": -79.28076906793846,
+        "ok": false
+      }
+    },
+    "derated_5v_filt_rd1": {
+      "c_5vf1a_eff_uf": 6.0,
+      "c_5vf1b_eff_uf": 6.0,
+      "c_ldo_in_each_eff_uf": 0.7,
+      "peak_db": 0.8970997421154915,
+      "worst_10_50_db": -76.65459768726662,
+      "ok": true
+    },
+    "clk_bead_4v2_clk": {
+      "c_4v2c1_2x10uf_derated_2x6uf": true,
+      "c_vdd1_10uf_derated_6uf": {
+        "peak_db": 4.122249874112681,
+        "f_peak_khz": 37.15352290971707,
+        "worst_10_50_db": -75.2103389524927,
+        "ok": false
+      },
+      "c_vdd1_1uf_derated_0p7uf": {
+        "peak_db": 1.1173200469458389,
+        "f_peak_khz": 52.48074602497698,
+        "worst_10_50_db": -76.86315436174026,
+        "ok": true
+      },
+      "c_vdd1_1uf_nominal": {
+        "peak_db": 1.3031130411040786,
+        "f_peak_khz": 56.2341325190346,
+        "worst_10_50_db": -75.45871981798699,
+        "ok": true
+      },
+      "recommended_c_vdd1": "1uF_25V_X7R"
+    },
+    "assumptions_and_limits": {
+      "power_network_scope": "04_power_bead_ac models FB_5V_ANA1 + 5V_FILT passive network (2x10uF_25V_X5R + 1R // 100nF // 2x1uF) at 10kohm and 100ohm loads; 04b_clk_bead_ac separately models FB_4V2_CLK1 + 4.2V_CLK (2x10uF_25V_X5R + 1R // C_CLK1=1uF // C_VDD1=1uF // 3x100nF). LDO active PSRR is taken from TI TPS7A20 datasheet."
+    },
+    "pass": true
+  }
+}

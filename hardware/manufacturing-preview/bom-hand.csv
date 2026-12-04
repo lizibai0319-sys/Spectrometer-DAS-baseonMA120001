@@ -1,0 +1,11 @@
+﻿Assembly,References,Qty,Value,Footprint,LCSC,SMT_Factory_Excluded,DFM_Notes
+Hand,J_MCU1,1,IDC_2x05_M144Z,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical,TBD,YES,Hand-solder THT; Exclude from SMT BOM/POS in Phase 3 PCB while keeping pads
+Hand,J_PWR_EXT1,1,JST_XH_2P_5V,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,JP_5V_MCU1,1,OPEN=DUAL_USB,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,U_CCD1,1,TCD1304DG_DIP22,Package_DIP:DIP-22_W10.16mm,TBD,YES,Hand-solder THT; Exclude from SMT BOM/POS in Phase 3 PCB while keeping pads
+Hand,"U_AFE1, U_AFE2",2,OPA350UA,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,U_CLK1,1,SN74LV4T125PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,TBD,YES,Half-SMT: TSSOP-14 0.65mm hand-solder with flux/drag-solder OR assign to JLCPCB SMT Extended during PCBA
+Hand,U_REF1,1,REF3025,Package_TO_SOT_SMD:SOT-23-3,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,U_LDO33,1,TPS7A2033PDBVR,Package_TO_SOT_SMD:SOT-23-5,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,U_LDO42,1,TPS7A2042PDBVR,Package_TO_SOT_SMD:SOT-23-5,TBD,YES,Half-SMT hand-solder IC/THT part
+Hand,RV_BIAS1,1,10k_3296W,Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical,TBD,YES,Half-SMT hand-solder IC/THT part
